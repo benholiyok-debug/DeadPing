@@ -1,0 +1,6 @@
+# DEAD-PING runtime requirements
+# Python: 3.10 or newer (required; install through your Linux package manager)
+# toilet: required for the full metal ASCII banner (system package, not a pip package)
+#
+# Python third-party packages: none.
+# DEAD-PING uses only the Python standard library.
